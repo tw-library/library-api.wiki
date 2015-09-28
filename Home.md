@@ -1,5 +1,5 @@
 Welcome to the library-api wiki!
 
-# Getting started:
+## Getting started
 
 Building your project with **IntelliJ IDEA**
